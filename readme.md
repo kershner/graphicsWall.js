@@ -2,6 +2,8 @@
 
 A framework for interactive WebGL backgrounds over fullscreen displays. Grass, water, orbs, and fabric starter walls are included.
 
+![Animated orbs preview](https://djfdm802jwooz.cloudfront.net/misc/orbs.gif)
+
 [Try the live demo](https://kershner.org/graphicsWall)
 
 ## How to use
