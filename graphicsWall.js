@@ -1,6 +1,6 @@
 const DEFAULT_ASSET_BASE_URL = new URL(".", import.meta.url).href;
 const THREE_PATH = "vendor/three.js/r160/three.min.js";
-const DEFAULT_TITLE_URL = "https://github.com/kershner/kershner_org/tree/master/static/js/graphicsWall";
+const DEFAULT_TITLE_URL = "https://github.com/kershner/graphicsWall.js";
 const DEFAULT_SETTINGS_ICON = "☰";
 
 
